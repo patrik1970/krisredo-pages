@@ -50,4 +50,4 @@ body { overflow-wrap: anywhere; }
 .qr > a { flex: 0 0 12rem; max-width: 100%; }
 .qr img { display: block; width: 100%; height: auto; background: white; border-radius: .5rem; }
 .qr p { color: #bdcdd6; }
-@media (max-width: 36rem) { .qr { flex-direction: column; align-items: flex-start; } .qr > a { flex-basis: auto; width: 12rem; align-self: center; } }
+@media (max-width: 53.999rem) { .qr { display: none; } }
